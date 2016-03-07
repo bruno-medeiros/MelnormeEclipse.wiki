@@ -11,6 +11,6 @@ For more information, or to get started building an IDE based on MelnormeEclipse
 
 #### Projects using MelnormeEclipse:
 
- * DDT - http://ddt-ide.github.io/
- * RustDT - http://rustdt.github.io/
  * Goclipse - http://goclipse.github.io/
+ * RustDT - http://rustdt.github.io/
+ * DDT - http://ddt-ide.github.io/
