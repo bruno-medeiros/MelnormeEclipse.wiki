@@ -7,8 +7,7 @@ MelnormeEclipse is a framework for building Eclipse based IDEs for general purpo
 
 * MelnormeEclipse is not linked to as a library, instead the whole source of MelnormeEclipse is embedded in the concrete IDE. This means each concrete IDE has its own version of MelnormeEclipse, which can be updated or modified separately. (see [Design notes](https://github.com/bruno-medeiros/MelnormeEclipse/blob/master/README-MelnormeEclipse.md#design-notes) for the motivation for this)
 
-* Maximum Compile time Checking, see: [Maximum-Compile-time-Checking](https://github.com/bruno-medeiros/MelnormeEclipse/wiki/Maximum-Compile-time-Checking) for more info [[Link Text|Maximum-Compile-time-Checking]]
-
+* [[Maximum Compile-time type and contract checking|Maximum-Compile-time-Checking]].
 
 
 For more information, or to get started building an IDE based on MelnormeEclipse, see: https://github.com/bruno-medeiros/MelnormeEclipse/blob/master/README-MelnormeEclipse.md
